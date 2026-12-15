@@ -1,0 +1,134 @@
+[
+    {
+        "id": "p01",
+        "name": "Blanc Pétale",
+        "description": "Jemná květinová vůně s tóny bílé růže, pivoňky a pižma. Lehká a nenápadná, ideální na každý den.",
+        "price": 549,
+        "tags": {
+            "scentType": ["floral"],
+            "occasion": ["day", "work"],
+            "intensity": ["light"]
+        }
+    },
+    {
+        "id": "p02",
+        "name": "Rose Nocturne",
+        "description": "Smyslná růže v kombinaci s pačuli a vanilkou. Výrazná vůně pro večerní příležitosti.",
+        "price": 689,
+        "tags": {
+            "scentType": ["floral", "oriental"],
+            "occasion": ["evening", "special"],
+            "intensity": ["strong"]
+        }
+    },
+    {
+        "id": "p03",
+        "name": "Jasmine Garden",
+        "description": "Svěží jasmín s citrusovým začátkem a jemným dřevitým základem. Elegantní volba do kanceláře.",
+        "price": 599,
+        "tags": {
+            "scentType": ["floral", "fresh"],
+            "occasion": ["day", "work"],
+            "intensity": ["medium"]
+        }
+    },
+    {
+        "id": "p04",
+        "name": "Cedar Noir",
+        "description": "Hluboká dřevitá vůně s cedrem, vetiverem a kouřovými tóny. Sebevědomá a nezaměnitelná.",
+        "price": 729,
+        "tags": {
+            "scentType": ["woody"],
+            "occasion": ["evening", "special"],
+            "intensity": ["strong"]
+        }
+    },
+    {
+        "id": "p05",
+        "name": "Sandal Silk",
+        "description": "Krémové santalové dřevo s jemným pižmem. Hřejivá, ale decentní vůně na celý den.",
+        "price": 619,
+        "tags": {
+            "scentType": ["woody"],
+            "occasion": ["day", "work"],
+            "intensity": ["medium"]
+        }
+    },
+    {
+        "id": "p06",
+        "name": "Forest Mist",
+        "description": "Zelené tóny jehličí, mechu a bergamotu. Lehká dřevitě-svěží vůně připomínající ranní les.",
+        "price": 579,
+        "tags": {
+            "scentType": ["woody", "fresh"],
+            "occasion": ["day"],
+            "intensity": ["light"]
+        }
+    },
+    {
+        "id": "p07",
+        "name": "Aqua Breeze",
+        "description": "Mořská svěžest s citronem, mátou a mořskou solí. Osvěžující vůně na léto a sport.",
+        "price": 499,
+        "tags": {
+            "scentType": ["fresh"],
+            "occasion": ["day"],
+            "intensity": ["light"]
+        }
+    },
+    {
+        "id": "p08",
+        "name": "Citrus Bloom",
+        "description": "Šťavnatý grapefruit a mandarinka s květem pomerančovníku. Energická a čistá vůně do práce.",
+        "price": 529,
+        "tags": {
+            "scentType": ["fresh", "floral"],
+            "occasion": ["work", "day"],
+            "intensity": ["medium"]
+        }
+    },
+    {
+        "id": "p09",
+        "name": "Amber Velvet",
+        "description": "Orientální ambra, skořice a tonkové boby. Bohatá, hřejivá vůně s dlouhou výdrží.",
+        "price": 749,
+        "tags": {
+            "scentType": ["oriental"],
+            "occasion": ["evening", "special"],
+            "intensity": ["strong"]
+        }
+    },
+    {
+        "id": "p10",
+        "name": "Vanilla Dusk",
+        "description": "Sladká vanilka s karamelem a jemným dřevem. Útulná vůně pro večery i zvláštní chvíle.",
+        "price": 649,
+        "tags": {
+            "scentType": ["oriental", "woody"],
+            "occasion": ["evening"],
+            "intensity": ["medium"]
+        }
+    },
+    {
+        "id": "p11",
+        "name": "Oud Royale",
+        "description": "Luxusní oud se šafránem a růží. Intenzivní vůně pro výjimečné příležitosti.",
+        "price": 899,
+        "tags": {
+            "scentType": ["oriental", "woody"],
+            "occasion": ["special"],
+            "intensity": ["strong"]
+        }
+    },
+    {
+        "id": "p12",
+        "name": "Soft Musk",
+        "description": "Čisté bílé pižmo s náznakem květin a pudru. Nenápadná vůně „druhé kůže“ vhodná kamkoliv.",
+        "price": 519,
+        "tags": {
+            "scentType": ["floral", "oriental"],
+            "occasion": ["day", "work", "evening"],
+            "intensity": ["light"]
+        }
+    }
+]

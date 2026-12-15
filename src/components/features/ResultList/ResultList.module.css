@@ -1,0 +1,95 @@
+.ResultList {
+    width: 100%;
+}
+
+.ResultList__pinkText {
+    font-size: var(--font-size-md);
+    color: var(--color-pink);
+    margin-bottom: -2px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.ResultList__title {
+    margin-bottom: var(--space-2);
+    text-align: center;
+}
+
+.ResultList__tags {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+}
+
+.ResultList__tag {
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--color-primary);
+    background-color: var(--color-surface);
+}
+
+.ResultList__cardsWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--space-3);
+
+    @media (max-width: 650px) {
+        grid-template-columns: 1fr;
+        gap: var(--space-5);
+    }
+}
+
+.ResultList__card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-border-light);
+}
+
+.ResultList__cardContent {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--space-1);
+    padding: var(--space-2);
+}
+
+.ResultList__cardTitle {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.ResultList__cardDescription {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-2);
+}
+
+.ResultList__cardImg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    width: 100%;
+    background-color: var(--color-surface);
+}
+
+.ResultList__buttonReset {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-6);
+}
+
+.ResultList__cardPrice {
+    font-size: var(--font-size-md);
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.ResultList__cardCategory {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}

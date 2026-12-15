@@ -1,0 +1,117 @@
+.QuestionStep {
+    width: 100%;
+}
+
+.QuestionStep__fieldset {
+    border: 0;
+    min-width: 0;
+}
+
+.QuestionStep__options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+
+    @media (min-width: 560px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.QuestionStep__buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: var(--space-6);
+}
+
+.QuestionStep__buttonWrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.QuestionStep__error {
+    font-size: var(--font-size-sm);
+    color: red;
+    margin: var(--space-2) 0 var(--space-4) 0;
+}
+
+.QuestionStep__option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    min-height: 72px;
+    padding: var(--space-4) var(--space-5);
+    border: 1px solid var(--color-border-light);
+    background-color: var(--color-white);
+    text-align: left;
+    cursor: pointer;
+    transition:
+        border-color 0.15s ease,
+        background-color 0.15s ease,
+        box-shadow 0.15s ease;
+
+    @media (hover: hover) {
+        &:hover {
+            border-color: var(--color-primary);
+        }
+    }
+
+    &:has(.QuestionStep__input:checked) {
+        border-color: var(--color-primary);
+        box-shadow: inset 0 0 0 1px var(--color-primary);
+        background-color: var(--color-surface);
+    }
+
+    &:has(.QuestionStep__input:focus-visible) {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
+    }
+}
+
+.QuestionStep__input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+}
+
+.QuestionStep__progress {
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 4px;
+    border: 0;
+    background: var(--color-progress-track);
+    margin: var(--space-1) 0 var(--space-5);
+
+    &::-webkit-progress-bar {
+        background: var(--color-progress-track);
+    }
+    &::-webkit-progress-value {
+        background: var(--color-primary);
+    }
+    &::-moz-progress-bar {
+        background: var(--color-primary);
+    }
+}
+
+.QuestionStep__textMuted {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
+
+.QuestionStep__text {
+    display: flex;
+    flex-direction: column;
+}
+
+.QuestionStep__label {
+    font-weight: 600;
+}
+
+.QuestionStep__title {
+    margin-bottom: var(--space-4);
+}

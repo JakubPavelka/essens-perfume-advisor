@@ -1,0 +1,25 @@
+:root {
+    --color-surface: #eef2f6;
+    --color-text: #212529;
+    --color-text-muted: #5c5c66;
+    --color-primary: #002e5d;
+    --color-pink: #dc0069;
+    --color-border: #0a246a;
+    --color-border-light: #d4d0d0;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-progress-track: #e4e6ee;
+
+    --font-body: 'Roboto Variable', system-ui, sans-serif;
+    --font-size-sm: 0.875rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 2rem;
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+}
